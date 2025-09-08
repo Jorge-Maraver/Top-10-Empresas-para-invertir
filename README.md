@@ -6,4 +6,4 @@ Esta tarea trataba de hacernos mostrar nuestras competencias en web scrapping, h
 
 El trabajo fue realizado en Google Collab y se usó una base de datos PostgresSQL en Supabase.
 
-Aquí aparece el notebook principal usado para la elaboración del trabajo, las 10 empresas elegidas en formato parquet (requisito del enunciado) y una memoria explicativa del proceso
+Aquí aparece el notebook principal usado para la elaboración del trabajo, las 10 empresas elegidas en formato parquet (requisito del enunciado) y una memoria explicativa del proceso.
